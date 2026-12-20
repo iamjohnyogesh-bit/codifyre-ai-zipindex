@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-zipindex"
+version = "0.1.0"
+description = "Index zip and tar archives and answer: which archive has this file, what is duplicated, what is unsafe."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["zip", "tar", "archive", "index", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: System :: Archiving",
+]
+dependencies = []
+
+[project.scripts]
+zipindex = "zipindex.cli:main"
+
+[tool.setuptools]
+packages = ["zipindex"]
